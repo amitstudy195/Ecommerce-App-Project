@@ -10,6 +10,7 @@ import Order from './pages/Order'
 import PlaceOrder from './pages/PlaceOrder'
 import Product from './pages/Product'
 import Navbar from './components/Navbar'
+import Footer from './components/Footer'
 
 const App = () => {
   return (
@@ -28,6 +29,7 @@ const App = () => {
           <Route path='/place-order' element={<PlaceOrder/>} />
           <Route path='/product' element={<Product/>} />
         </Routes>
+        <Footer/>
     </div>
   )
 }
